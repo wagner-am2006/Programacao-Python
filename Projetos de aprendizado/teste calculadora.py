@@ -1,0 +1,7 @@
+a = int(input("Digite o primeiro número "))
+b = int(input("Digite o segundo número "))
+print("a soma dos números é", (a+b))
+print("a subtração dos números é", (a-b))
+print("A multiplicação desses números é", (a*b))
+print("a divisão desses números é", (a/b))
+print("o resto da divisão é", (a%b))
